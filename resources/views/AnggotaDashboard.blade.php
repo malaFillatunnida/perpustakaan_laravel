@@ -89,9 +89,8 @@
             </h3>
             <ol class=text-light>
                 <li class=text-light>Waktu peminjaman maksimal 1 minggu</li>
-                <li class=text-light>Setiap anggota hanya dapat meminjam maksima 3 buku</li>
-                <li class=text-light>Jika pengenbalian buku lebih dari waktu yang ditentukan akan diberikan denda setiap
-                    buku Rp.15.000/minggu.</li>
+                <li class=text-light>Jika pengembalian buku lebih dari waktu yang ditentukan akan diberikan denda
+                    Rp.1.000/hari.</li>
                 <li class=text-light>Jika telah meminjam buku,silahkan ke tempat petugas untuk melakukan konfirmasi</li>
                 <li class=text-light>Jika Terlambat mengembalikan buku dan mendapat denda, maka wajib langsung membayar pada
                     petugas saat mengembalikan buku</li>

@@ -59,23 +59,6 @@
                                 @enderror
                             </div>
 
-                            {{-- REMEMBER + LUPA PASSWORD --}}
-                            <div class="mb-4 d-flex justify-content-between align-items-center">
-                                <div class="form-check">
-                                    <input class="form-check-input rk-form-check-input" type="checkbox" name="remember"
-                                        id="remember" {{ old('remember') ? 'checked' : '' }}>
-                                    <label class="form-check-label" for="remember">
-                                        Ingat Saya
-                                    </label>
-                                </div>
-
-                                @if (Route::has('password.request'))
-                                    <a href="{{ route('password.request') }}" class="text-decoration-none text-teal">
-                                        Lupa Kata Sandi?
-                                    </a>
-                                @endif
-                            </div>
-
                             {{-- BUTTON LOGIN --}}
                             <button type="submit" class="btn rk-btn-login text-light">
                                 <i class="fas fa-sign-in-alt me-2"></i> Masuk
